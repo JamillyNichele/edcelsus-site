@@ -20,3 +20,4 @@ Feito com carinho para a minha família.
 - Balão flutuante que abre a conversa no WhatsApp
 - Animações de entrada e de rolagem, que ficam mais calmas para quem pede menos movimento no aparelho
 
+https://edcelsus.restaurantee.workers.dev/
